@@ -1,0 +1,130 @@
+{
+  "flights": [
+    {
+      "id": 1,
+      "airline": "AiroFast",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "departure": "2025-10-01T09:30:00",
+      "arrival": "2025-10-01T11:00:00",
+      "price": 3500,
+      "seats": 24
+    },
+    {
+      "id": 2,
+      "airline": "SkyHigh",
+      "from": "Pune",
+      "to": "Bengaluru",
+      "departure": "2025-10-02T13:00:00",
+      "arrival": "2025-10-02T14:30:00",
+      "price": 4200,
+      "seats": 20
+    },
+    {
+      "airline": "Indigo",
+      "from": "Pune National Airport",
+      "to": "Dubai",
+      "departure": "2025-09-23T15:00",
+      "arrival": "2025-09-26T15:01",
+      "price": 79000,
+      "seats": 8,
+      "id": 3
+    }
+  ],
+  "bookings": [
+    {
+      "flightId": 1,
+      "flightSummary": "Mumbai → Delhi (AiroFast)",
+      "passengerName": "swapnil",
+      "email": "swapnilpopalghat44@gmail.com",
+      "seats": 6,
+      "total": 21000,
+      "bookedAt": "2025-09-22T12:56:55.619Z",
+      "id": 1
+    },
+    {
+      "flightId": 1,
+      "flightSummary": "Mumbai → Delhi (AiroFast)",
+      "airline": "AiroFast",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "departure": "2025-10-01T09:30:00",
+      "arrival": "2025-10-01T11:00:00",
+      "passengerName": "swapnil",
+      "email": "swapnilpopalghat44@gmail.com",
+      "seats": 1,
+      "total": 3500,
+      "bookedAt": "2025-09-22T13:15:27.839Z",
+      "id": 2
+    },
+    {
+      "flightId": 3,
+      "flightSummary": "Pune National Airport → Dubai (Indigo)",
+      "airline": "Indigo",
+      "from": "Pune National Airport",
+      "to": "Dubai",
+      "departure": "2025-09-23T15:00",
+      "arrival": "2025-09-26T15:01",
+      "passengerName": "Viraj",
+      "email": "viraj@gmail.com",
+      "seats": 2,
+      "total": 158000,
+      "bookedAt": "2025-09-23T09:33:01.867Z",
+      "id": 3
+    },
+    {
+      "flight": "swapnil",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "date": "2025-09-23",
+      "time": "08:00",
+      "id": 1758631869917
+    },
+    {
+      "flight": "swapnil",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "date": "2025-09-25",
+      "time": "09:00",
+      "id": 1758632006555
+    }
+  ],
+  "users": [
+    {
+      "name": "soham",
+      "email": "swapnilpopalghat44@gmail.com",
+      "password": "123456",
+      "id": 4
+    },
+    {
+      "name": "Nikhil",
+      "email": "nikhil@gmail.com",
+      "password": "12345678",
+      "id": 5
+    },
+    {
+      "name": "Viraj Thube",
+      "email": "virajthube@gmail.com",
+      "password": "12345678",
+      "id": 7
+    },
+    {
+      "name": "Omkar Jagtap",
+      "email": "omkarjagtap@gmail.com",
+      "password": "123456",
+      "id": 8
+    },
+    {
+      "name": "Swapnil Popalghat",
+      "email": "swapnilpopalghat44@gmail.com",
+      "password": "jgjh",
+      "id": 9
+    },
+    {
+      "name": "Viraj Thube",
+      "email": "viraj123@gmail.com",
+      "password": "12345",
+      "id": 10
+    }
+  ]
+}
